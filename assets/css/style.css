@@ -1,0 +1,107 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', sans-serif;
+  }
+  
+  body {
+    background: #f5f7fa;
+    color: #333;
+  }
+  
+  .container {
+    width: 80%;
+    margin: auto;
+    padding: 20px;
+  }
+  
+  .header {
+    background: #1e293b;
+    color: white;
+    text-align: center;
+    padding: 40px 0;
+  }
+  
+  .navbar {
+    background: #334155;
+    text-align: center;
+    padding: 10px;
+  }
+  
+  .navbar a {
+    color: white;
+    margin: 15px;
+    text-decoration: none;
+    font-weight: 500;
+  }
+  
+  .navbar a:hover {
+    text-decoration: underline;
+  }
+  
+  .about {
+    display: flex;
+    gap: 30px;
+    align-items: center;
+  }
+  
+  .about img {
+    width: 150px;
+    border-radius: 50%;
+  }
+  
+  h2 {
+    margin-bottom: 10px;
+    color: #1e293b;
+  }
+  
+  h3 {
+    margin-top: 20px;
+  }
+  
+  .biodata-table {
+    width: 100%;
+    border-collapse: collapse;
+  }
+  
+  .biodata-table th, 
+  .biodata-table td {
+    border: 1px solid #ccc;
+    padding: 12px;
+  }
+  
+  .biodata-table th {
+    background: #e2e8f0;
+    text-align: left;
+  }
+  
+  .footer {
+    background: #1e293b;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    margin-top: 40px;
+  }
+  .profile {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    margin-top: 30px;
+  }
+  
+  .profile img {
+    width: 150px;          /* Adjust size */
+    height: 150px;
+    border-radius: 50%;     /* Makes it circular */
+    object-fit: cover;      /* Keep aspect ratio */
+    border: 2px solid #1e293b;  /* Optional border */
+  }
+  
+  .profile div {
+    max-width: 600px;
+  }
+  
+
+
+  
